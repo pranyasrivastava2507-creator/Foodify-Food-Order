@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #fafafa;
+  color: #222;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 15px 40px;
+  background-color: #ffffff;
+  border: 2px solid black;
+  margin: 10px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 60px;
+  width: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.foodify {
+  font-size: 25px;
+  color: #ff5100;
+}
+
+.nav-items ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 32px;
+}
+
+.nav-items ul li {
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-items ul li:hover {
+  color: #ff5200;
+}
+
+.link {
+  color: black;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: #ff5200;
+}
+
+.notice-banner {
+  margin: 10px 20px;
+  padding: 10px 16px;
+  background-color: #fff4e5;
+  border: 1px solid #f0b46b;
+  border-radius: 6px;
+  color: #6b4400;
+  font-size: 14px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #555;
+}
+
+.res-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  padding: 0 20px 30px;
+  gap: 20px;
+}
+
+.res-card {
+  padding: 10px;
+  width: 280px;
+  min-height: 390px;
+  background-color: #e8e3e3;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.res-card:hover {
+  border-color: black;
+  cursor: pointer;
+  background-color: #dbd2d2;
+}
+
+.res-logo {
+  display: block;
+  height: 190px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  margin: 15px 20px;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-search {
+  padding: 10px 16px;
+  background-color: rgba(192, 248, 248, 0.666);
+  cursor: pointer;
+  border: 1px solid black;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.btn-search:hover {
+  background-color: rgba(120, 167, 167, 0.666);
+  color: #6b1e1a;
+}
+
+.search-box {
+  height: 42px;
+  width: min(300px, 75vw);
+  padding: 0 12px;
+  font-size: 15px;
+  border: 1px solid #444;
+  border-radius: 4px;
+}
+
+.search-box:hover {
+  border: 2px solid black;
+}
+
+.filter-btn {
+  padding: 10px 16px;
+  background-color: rgb(192, 248, 248);
+  cursor: pointer;
+  border: 1px solid black;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.filter-btn:hover {
+  background-color: rgb(156, 231, 231);
+}
+
+.filter-btn:active {
+  background-color: #febf61;
+}
+
+.shimmer-container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  gap: 20px;
+}
+
+.shimmer-card {
+  width: 280px;
+  height: 390px;
+  background-color: #eaeaea;
+  border-radius: 8px;
+}
+
+/* ABOUT US */
+
+.about-container {
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-heading {
+  font-size: 36px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #ff4d4d;
+}
+
+.about-subheading {
+  font-size: 24px;
+  margin-top: 30px;
+  color: #333;
+}
+
+.about-text {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.about-list {
+  font-size: 18px;
+  padding-left: 20px;
+  color: #444;
+}
+
+.about-list li {
+  margin-bottom: 10px;
+}
+
+/* Contact Us */
+
+.contact-container {
+  margin: 40px auto;
+  padding: 30px;
+  max-width: 800px;
+}
+
+.contact-heading {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #ff4d4d;
+}
+
+.contact-text {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.contact-box {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  line-height: 2;
+  border: 2px solid gray;
+}
+
+/* Error-Container */
+
+.error-container {
+  color: #565555;
+  margin: 20px;
+  padding: 20px;
+  line-height: 1.8;
+}
+
+@media (max-width: 640px) {
+  .header {
+    padding: 15px 20px;
+  }
+
+  .nav-items ul {
+    gap: 16px;
+  }
+}

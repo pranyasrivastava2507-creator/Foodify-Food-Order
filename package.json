@@ -1,0 +1,27 @@
+{
+  "name": "foodify",
+  "version": "1.0.0",
+  "description": "Foodify React food ordering app",
+  "scripts": {
+    "start": "parcel Foodify2/index.html",
+    "start:src": "parcel src/index.html",
+    "build": "parcel build Foodify2/index.html --public-url /",
+    "build:src": "parcel build src/index.html --public-url /",
+    "serve": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "browserslist": "> 0.5%, last 2 versions, not dead",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^6.30.3"
+  }
+}
